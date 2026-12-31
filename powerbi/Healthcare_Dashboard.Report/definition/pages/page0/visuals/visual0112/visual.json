@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "visual0112",
+  "position": {
+    "x": 640,
+    "y": 90,
+    "z": 4000,
+    "height": 110,
+    "width": 300
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "visits"
+                    }
+                  },
+                  "Property": "Avg Bill"
+                }
+              },
+              "queryRef": "visits.Avg Bill"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

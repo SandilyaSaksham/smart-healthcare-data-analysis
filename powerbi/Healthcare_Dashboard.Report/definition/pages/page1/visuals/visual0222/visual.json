@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "visual0222",
+  "position": {
+    "x": 20,
+    "y": 465,
+    "z": 6000,
+    "height": 240,
+    "width": 1240
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "visits"
+                    }
+                  },
+                  "Property": "diagnosis"
+                }
+              },
+              "queryRef": "visits.diagnosis",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "visits"
+                    }
+                  },
+                  "Property": "Total Visits"
+                }
+              },
+              "queryRef": "visits.Total Visits"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Visits by diagnosis'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

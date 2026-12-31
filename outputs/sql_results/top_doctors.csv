@@ -1,0 +1,13 @@
+doctor_name,department_name,revenue,rnk
+Dr. 01,Cardiology,5628365.0,1
+Dr. 13,Cardiology,5392370.0,2
+Dr. 23,General Medicine,1711415.0,1
+Dr. 11,General Medicine,1701944.0,2
+Dr. 15,Neurology,6004910.0,1
+Dr. 03,Neurology,5789408.0,2
+Dr. 06,Oncology,9366472.0,1
+Dr. 18,Oncology,8211338.0,2
+Dr. 02,Orthopedics,4724111.0,1
+Dr. 20,Orthopedics,4622556.0,2
+Dr. 04,Pediatrics,1904876.0,1
+Dr. 22,Pediatrics,1848276.0,2

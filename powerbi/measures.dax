@@ -1,0 +1,13 @@
+-- Har measure alag se: Modeling > New measure
+Total Visits = COUNTROWS(visits)
+Total Revenue = SUM(visits[bill_amount])
+Avg Bill = AVERAGE(visits[bill_amount])
+Unique Patients = DISTINCTCOUNT(visits[patient_id])
+Avg Rating = AVERAGE(visits[satisfaction])
+Avg Length of Stay = CALCULATE(AVERAGE(visits[length_of_stay]), visits[visit_type] = "Inpatient")
+Readmission % = DIVIDE(SUM(visits[readmitted_30d]), CALCULATE(COUNTROWS(visits), visits[visit_type] = "Inpatient"))
+Revenue LY = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Date'[Date]))
+YoY Growth % = DIVIDE([Total Revenue] - [Revenue LY], [Revenue LY])
+
+-- Modeling > New table
+Date = CALENDAR(DATE(2025,1,1), DATE(2026,12,31))

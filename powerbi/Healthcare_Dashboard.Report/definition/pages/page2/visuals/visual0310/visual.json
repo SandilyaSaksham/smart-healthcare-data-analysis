@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "visual0310",
+  "position": {
+    "x": 20,
+    "y": 90,
+    "z": 1000,
+    "height": 110,
+    "width": 403
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "visits"
+                    }
+                  },
+                  "Property": "Readmission %"
+                }
+              },
+              "queryRef": "visits.Readmission %"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
